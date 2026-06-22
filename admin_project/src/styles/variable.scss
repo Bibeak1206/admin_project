@@ -1,0 +1,51 @@
+// ===== Layout Dimensions =====
+$base-menu-width: 260px;
+$base-menu-fold-width: 50px;
+$base-navigation-height: 50px;
+
+// ===== Color System — Warm Sand & Sage =====
+// Primary
+$warm-sand: #E8DCC8;
+$warm-sand-light: #F2EBE0;
+$warm-sand-dark: #D4C9B5;
+$sage-green: #8FA88A;
+$sage-green-light: #A8C4A2;
+$sage-green-dark: #6B8565;
+$off-white: #FAF8F5;
+$cream: #F5F0E8;
+
+// Accent
+$terracotta: #C4725E;
+$terracotta-light: #D4897A;
+$terracotta-dark: #A85A48;
+$dusk-pink: #C9A0A0;
+$dusk-pink-light: #DDB8B8;
+
+// Neutral
+$charcoal: #2C2C2C;
+$charcoal-light: #4A4A4A;
+$warm-gray: #8A8278;
+$warm-gray-light: #B5AFA7;
+$warm-gray-dark: #5C5650;
+
+// Background
+$bg-primary: #FAF8F5;
+$bg-card: #FFFFFF;
+$bg-sidebar: #3A4A3C;
+$bg-sidebar-dark: #2D3B2F;
+
+// ===== Typography =====
+$font-serif: 'Cormorant Garamond', 'Noto Serif SC', Georgia, serif;
+$font-sans: 'Inter', 'Noto Serif SC', system-ui, -apple-system, sans-serif;
+$font-mono: 'JetBrains Mono', 'SF Mono', monospace;
+
+// ===== Easing =====
+$ease-quiet: cubic-bezier(.22, 1, .36, 1);
+$ease-precise: cubic-bezier(.4, 0, .2, 1);
+$ease-emphasis: cubic-bezier(.16, 1, .3, 1);
+$ease-breathe: cubic-bezier(.4, 0, .6, 1);
+
+// ===== Shadows =====
+$shadow-soft: 0 2px 16px rgba(44, 44, 44, 0.06);
+$shadow-card: 0 4px 24px rgba(44, 44, 44, 0.08);
+$shadow-hover: 0 8px 32px rgba(44, 44, 44, 0.12);

@@ -1,0 +1,31 @@
+name: "vue3_admin"
+mode: "release"          # 生产环境改为 release
+port: 10086
+version: "v0.0.1"
+
+static:
+  host: "0.0.0.0"        # 生产环境监听所有接口
+  path: "./static"
+
+snowflake:
+  start_time: "2024-09-01"
+  machine_id: 1
+
+auth:
+  jwt_expire: 8760
+
+log:
+  level: "info"           # 生产环境用 info，不要用 debug
+  filename: "web_app.log"
+  max_size: 200
+  max_age: 30
+  max_backups: 7
+
+mysql:
+  host: "vue3_admin_mysql"   # Docker Compose 中使用容器名作为主机名
+  port: 3306
+  user: "vue3_admin"
+  password: "YOUR_STRONG_PASSWORD_HERE"   # <-- 部署时改成强密码
+  dbname: "vue3_admin"
+  max_open_conns: 200
+  max_idle_conns: 10

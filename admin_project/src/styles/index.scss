@@ -1,0 +1,330 @@
+@use './reset.scss';
+
+::selection {
+  background: var(--theme-color, #8FA88A);
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #D4C9B5;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--theme-color, #8FA88A);
+}
+
+/* ===== Theme Color CSS Variable ===== */
+:root {
+  --theme-color: #8FA88A;
+}
+
+/* ============================================================
+   Dark Mode — 非Element Plus组件的自定义暗黑样式
+   (EP组件由 element-plus/theme-chalk/dark/css-vars.css 处理)
+   ============================================================ */
+
+html.dark,
+html.dark body {
+  color-scheme: dark;
+}
+
+/* Scrollbar */
+html.dark ::-webkit-scrollbar-track {
+  background: #1a1f1c;
+}
+html.dark ::-webkit-scrollbar-thumb {
+  background-color: #3a4a3c;
+}
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background-color: var(--theme-color, #8FA88A);
+}
+
+/* Layout container */
+html.dark .layout_container {
+  background-color: #1a1f1c;
+}
+
+/* Sidebar */
+html.dark .layout_slider {
+  background-color: #1a231e !important;
+}
+
+html.dark .layout_slider .el-menu {
+  background-color: #1a231e !important;
+}
+
+html.dark .layout_slider .el-menu-item,
+html.dark .layout_slider .el-sub-menu__title {
+  color: rgba(245, 240, 232, 0.7) !important;
+
+  &:hover {
+    background-color: rgba(143, 168, 138, 0.12) !important;
+    color: #F5F0E8 !important;
+  }
+
+  &.is-active {
+    color: #C4725E !important;
+    background-color: rgba(196, 114, 94, 0.08) !important;
+  }
+}
+
+/* Navigation bar */
+html.dark .layout_navigation {
+  background: rgba(26, 31, 28, 0.92) !important;
+  border-bottom-color: rgba(143, 168, 138, 0.15) !important;
+}
+
+html.dark .layout_navigation .el-breadcrumb__inner {
+  color: rgba(245, 240, 232, 0.55) !important;
+}
+html.dark .layout_navigation .el-breadcrumb__inner.is-link:hover {
+  color: #C4725E !important;
+}
+html.dark .layout_navigation .el-breadcrumb__separator {
+  color: rgba(143, 168, 138, 0.35) !important;
+}
+
+/* Main content area */
+html.dark .layout_main {
+  background-color: #1a1f1c !important;
+  color: rgba(245, 240, 232, 0.85);
+}
+
+/* Logo */
+html.dark .logo {
+  border-bottom-color: rgba(143, 168, 138, 0.12) !important;
+}
+
+/* Nav buttons */
+html.dark .nav-btn {
+  border-color: rgba(143, 168, 138, 0.25) !important;
+  color: rgba(245, 240, 232, 0.65) !important;
+}
+html.dark .nav-btn:hover {
+  border-color: var(--theme-color, #8FA88A) !important;
+  color: var(--theme-color, #8FA88A) !important;
+  background: rgba(143, 168, 138, 0.12) !important;
+}
+
+html.dark .nav-avatar {
+  border-color: rgba(143, 168, 138, 0.3) !important;
+}
+
+html.dark .el-dropdown-link {
+  color: rgba(245, 240, 232, 0.75) !important;
+}
+
+/* Home page */
+html.dark .home-container {
+  background-color: #1a1f1c !important;
+}
+
+html.dark .hero-eyebrow {
+  color: var(--theme-color, #8FA88A) !important;
+}
+
+html.dark .hero-greeting {
+  color: rgba(245, 240, 232, 0.5) !important;
+}
+html.dark .hero-greeting .greeting-name {
+  color: rgba(245, 240, 232, 0.85) !important;
+}
+
+html.dark .title-line {
+  color: #F5F0E8 !important;
+
+  &:nth-child(2) {
+    color: #A8C4A2 !important;
+  }
+}
+
+html.dark .hero-slogan {
+  color: rgba(245, 240, 232, 0.45) !important;
+}
+
+html.dark .hero-meta {
+  color: rgba(245, 240, 232, 0.3) !important;
+}
+
+html.dark .avatar-img {
+  border-color: var(--theme-color, #8FA88A) !important;
+}
+
+html.dark .stat-card {
+  background: #242d27 !important;
+  border-color: rgba(143, 168, 138, 0.15) !important;
+}
+html.dark .stat-number {
+  color: #F5F0E8 !important;
+}
+html.dark .stat-label {
+  color: rgba(245, 240, 232, 0.45) !important;
+}
+
+html.dark .quick-card {
+  background: #242d27 !important;
+  border-color: rgba(143, 168, 138, 0.15) !important;
+}
+html.dark .quick-card:hover {
+  border-color: rgba(143, 168, 138, 0.35) !important;
+}
+html.dark .quick-name {
+  color: rgba(245, 240, 232, 0.9) !important;
+}
+html.dark .quick-desc {
+  color: rgba(245, 240, 232, 0.35) !important;
+}
+html.dark .quick-arrow {
+  color: rgba(245, 240, 232, 0.3) !important;
+}
+
+html.dark .section-num {
+  color: rgba(143, 168, 138, 0.2) !important;
+}
+html.dark .section-title {
+  color: rgba(245, 240, 232, 0.85) !important;
+}
+html.dark .section-line {
+  background: rgba(143, 168, 138, 0.15) !important;
+}
+html.dark .home-footer {
+  color: rgba(245, 240, 232, 0.25) !important;
+}
+html.dark .home-footer .footer-sep {
+  color: rgba(196, 114, 94, 0.4) !important;
+}
+
+/* Login page */
+html.dark .login-container {
+  background-color: #1a1f1c !important;
+}
+html.dark .login-right {
+  background-color: #1a1f1c !important;
+}
+html.dark .form-title {
+  color: rgba(245, 240, 232, 0.9) !important;
+}
+html.dark .form-subtitle {
+  color: rgba(245, 240, 232, 0.4) !important;
+}
+html.dark .input-label {
+  color: rgba(245, 240, 232, 0.45) !important;
+}
+html.dark .login-form .el-input__wrapper {
+  background: #242d27 !important;
+  border-color: rgba(143, 168, 138, 0.2) !important;
+}
+html.dark .login-form .el-input__wrapper:hover {
+  border-color: var(--theme-color, #8FA88A) !important;
+}
+html.dark .login-form .el-input__wrapper.is-focus {
+  border-color: var(--theme-color, #8FA88A) !important;
+  box-shadow: 0 0 0 3px rgba(143, 168, 138, 0.12) !important;
+}
+html.dark .login-form .el-input__inner {
+  color: rgba(245, 240, 232, 0.9) !important;
+}
+html.dark .login-form .el-input__inner::placeholder {
+  color: rgba(245, 240, 232, 0.25) !important;
+}
+html.dark .login-form .el-input__prefix {
+  color: var(--theme-color, #8FA88A) !important;
+}
+html.dark .form-footer {
+  color: rgba(245, 240, 232, 0.2) !important;
+}
+
+/* Popover / Dropdown 暗色适配 */
+html.dark .setting-label {
+  color: rgba(245, 240, 232, 0.75) !important;
+}
+html.dark .color-hex {
+  color: rgba(245, 240, 232, 0.5) !important;
+}
+
+/* ===== Element Plus Button Hover Fix — 白天模式 ===== */
+/* 修复白天模式下按钮 hover 时颜色过浅导致文字看不清的问题 */
+
+.el-button--primary {
+  &:hover,
+  &:focus {
+    background-color: #6B8565 !important;
+    border-color: #6B8565 !important;
+    color: #fff !important;
+  }
+
+  &:active {
+    background-color: #5A7460 !important;
+    border-color: #5A7460 !important;
+  }
+}
+
+.el-button--danger {
+  &:hover,
+  &:focus {
+    background-color: #A85A48 !important;
+    border-color: #A85A48 !important;
+    color: #fff !important;
+  }
+
+  &:active {
+    background-color: #954A3A !important;
+    border-color: #954A3A !important;
+  }
+}
+
+.el-button--success {
+  &:hover,
+  &:focus {
+    background-color: #5A8A5A !important;
+    border-color: #5A8A5A !important;
+    color: #fff !important;
+  }
+
+  &:active {
+    background-color: #4A7A4A !important;
+    border-color: #4A7A4A !important;
+  }
+}
+
+.el-button--warning {
+  &:hover,
+  &:focus {
+    background-color: #B08840 !important;
+    border-color: #B08840 !important;
+    color: #fff !important;
+  }
+
+  &:active {
+    background-color: #9A7838 !important;
+    border-color: #9A7838 !important;
+  }
+}
+
+/* 文本按钮 hover */
+.el-button--text,
+.el-button.is-text {
+  &:hover,
+  &:focus {
+    color: #6B8565 !important;
+  }
+}
+
+/* 链接按钮 hover */
+.el-button--link,
+.el-button.is-link {
+  &:hover,
+  &:focus {
+    color: #6B8565 !important;
+  }
+}
